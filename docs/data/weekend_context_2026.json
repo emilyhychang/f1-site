@@ -2,6 +2,95 @@
   "round": 22,
   "eventName": "Qatar Grand Prix",
   "sprint": null,
-  "qualifying": null,
-  "updatedAt": "2026-11-28T20:10:06.416037+00:00"
+  "qualifying": [
+    {
+      "code": "RUS",
+      "position": 1
+    },
+    {
+      "code": "ANT",
+      "position": 2
+    },
+    {
+      "code": "NOR",
+      "position": 3
+    },
+    {
+      "code": "PIA",
+      "position": 4
+    },
+    {
+      "code": "HAD",
+      "position": 5
+    },
+    {
+      "code": "VER",
+      "position": 6
+    },
+    {
+      "code": "LEC",
+      "position": 7
+    },
+    {
+      "code": "LIN",
+      "position": 8
+    },
+    {
+      "code": "HAM",
+      "position": 9
+    },
+    {
+      "code": "LAW",
+      "position": 10
+    },
+    {
+      "code": "BEA",
+      "position": 11
+    },
+    {
+      "code": "GAS",
+      "position": 12
+    },
+    {
+      "code": "BOR",
+      "position": 13
+    },
+    {
+      "code": "COL",
+      "position": 14
+    },
+    {
+      "code": "CAM",
+      "position": 15
+    },
+    {
+      "code": "HUL",
+      "position": 16
+    },
+    {
+      "code": "SAI",
+      "position": 17
+    },
+    {
+      "code": "ALB",
+      "position": 18
+    },
+    {
+      "code": "ALO",
+      "position": 19
+    },
+    {
+      "code": "STR",
+      "position": 20
+    },
+    {
+      "code": "BOT",
+      "position": 21
+    },
+    {
+      "code": "PER",
+      "position": 22
+    }
+  ],
+  "updatedAt": "2026-11-29T07:33:18.771192+00:00"
 }
