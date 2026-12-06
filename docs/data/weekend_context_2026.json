@@ -2,6 +2,95 @@
   "round": 23,
   "eventName": "Abu Dhabi Grand Prix",
   "sprint": null,
-  "qualifying": null,
-  "updatedAt": "2026-12-05T20:34:04.505145+00:00"
+  "qualifying": [
+    {
+      "code": "HAD",
+      "position": 1
+    },
+    {
+      "code": "ANT",
+      "position": 2
+    },
+    {
+      "code": "RUS",
+      "position": 3
+    },
+    {
+      "code": "VER",
+      "position": 4
+    },
+    {
+      "code": "PIA",
+      "position": 5
+    },
+    {
+      "code": "HAM",
+      "position": 6
+    },
+    {
+      "code": "NOR",
+      "position": 7
+    },
+    {
+      "code": "LEC",
+      "position": 8
+    },
+    {
+      "code": "LIN",
+      "position": 9
+    },
+    {
+      "code": "LAW",
+      "position": 10
+    },
+    {
+      "code": "GAS",
+      "position": 11
+    },
+    {
+      "code": "HUL",
+      "position": 12
+    },
+    {
+      "code": "COL",
+      "position": 13
+    },
+    {
+      "code": "BEA",
+      "position": 14
+    },
+    {
+      "code": "SAI",
+      "position": 15
+    },
+    {
+      "code": "BOR",
+      "position": 16
+    },
+    {
+      "code": "ALB",
+      "position": 17
+    },
+    {
+      "code": "CAM",
+      "position": 18
+    },
+    {
+      "code": "ALO",
+      "position": 19
+    },
+    {
+      "code": "STR",
+      "position": 20
+    },
+    {
+      "code": "BOT",
+      "position": 21
+    },
+    {
+      "code": "PER",
+      "position": 22
+    }
+  ],
+  "updatedAt": "2026-12-06T07:40:17.110754+00:00"
 }
