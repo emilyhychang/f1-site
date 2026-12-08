@@ -1,93 +1,93 @@
 {
   "RUS": {
     "team": "Mercedes",
-    "avgRecentPosition": 6.2,
-    "avgRecentPoints": 7.6,
-    "avgDryPosition": 6.571428571428571,
+    "avgRecentPosition": 5.0,
+    "avgRecentPoints": 10.4,
+    "avgDryPosition": 6.478260869565218,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "ANT": {
     "team": "Mercedes",
-    "avgRecentPosition": 3.0,
-    "avgRecentPoints": 16.0,
-    "avgDryPosition": 3.380952380952381,
+    "avgRecentPosition": 3.2,
+    "avgRecentPoints": 15.4,
+    "avgDryPosition": 3.3043478260869565,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "LEC": {
     "team": "Ferrari",
-    "avgRecentPosition": 4.6,
-    "avgRecentPoints": 11.6,
-    "avgDryPosition": 6.238095238095238,
+    "avgRecentPosition": 7.2,
+    "avgRecentPoints": 5.8,
+    "avgDryPosition": 6.434782608695652,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "HAM": {
     "team": "Ferrari",
-    "avgRecentPosition": 5.4,
-    "avgRecentPoints": 9.6,
-    "avgDryPosition": 5.190476190476191,
+    "avgRecentPosition": 6.0,
+    "avgRecentPoints": 8.4,
+    "avgDryPosition": 5.304347826086956,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "NOR": {
     "team": "McLaren",
-    "avgRecentPosition": 4.0,
-    "avgRecentPoints": 13.4,
-    "avgDryPosition": 7.0,
+    "avgRecentPosition": 3.6,
+    "avgRecentPoints": 14.6,
+    "avgDryPosition": 6.695652173913044,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "VER": {
     "team": "Red Bull",
-    "avgRecentPosition": 1.6,
-    "avgRecentPoints": 21.6,
-    "avgDryPosition": 6.142857142857143,
+    "avgRecentPosition": 1.8,
+    "avgRecentPoints": 21.0,
+    "avgDryPosition": 5.826086956521739,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "BEA": {
     "team": "Haas F1 Team",
-    "avgRecentPosition": 16.0,
+    "avgRecentPosition": 14.0,
     "avgRecentPoints": 0.2,
-    "avgDryPosition": 14.571428571428571,
+    "avgDryPosition": 14.347826086956522,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "LIN": {
     "team": "RB F1 Team",
-    "avgRecentPosition": 15.6,
+    "avgRecentPosition": 18.6,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 11.666666666666666,
+    "avgDryPosition": 12.478260869565217,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "BOR": {
     "team": "Audi",
-    "avgRecentPosition": 15.8,
-    "avgRecentPoints": 0.8,
-    "avgDryPosition": 13.19047619047619,
+    "avgRecentPosition": 13.2,
+    "avgRecentPoints": 1.0,
+    "avgDryPosition": 13.0,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "GAS": {
     "team": "Alpine F1 Team",
-    "avgRecentPosition": 12.2,
-    "avgRecentPoints": 0.6,
-    "avgDryPosition": 11.238095238095237,
+    "avgRecentPosition": 11.8,
+    "avgRecentPoints": 2.4,
+    "avgDryPosition": 11.08695652173913,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "OCO": {
     "team": "Haas F1 Team",
@@ -100,102 +100,102 @@
   },
   "ALB": {
     "team": "Williams",
-    "avgRecentPosition": 15.6,
+    "avgRecentPosition": 16.4,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 16.61904761904762,
+    "avgDryPosition": 16.869565217391305,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "LAW": {
     "team": "RB F1 Team",
-    "avgRecentPosition": 8.6,
-    "avgRecentPoints": 4.0,
-    "avgDryPosition": 9.19047619047619,
+    "avgRecentPosition": 10.0,
+    "avgRecentPoints": 2.8,
+    "avgDryPosition": 9.391304347826088,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "COL": {
     "team": "Alpine F1 Team",
-    "avgRecentPosition": 16.2,
-    "avgRecentPoints": 0.0,
-    "avgDryPosition": 12.714285714285714,
+    "avgRecentPosition": 11.6,
+    "avgRecentPoints": 1.6,
+    "avgDryPosition": 12.434782608695652,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "SAI": {
     "team": "Williams",
-    "avgRecentPosition": 15.4,
-    "avgRecentPoints": 0.0,
-    "avgDryPosition": 14.666666666666666,
+    "avgRecentPosition": 13.6,
+    "avgRecentPoints": 0.8,
+    "avgDryPosition": 14.391304347826088,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "PER": {
     "team": "Cadillac F1 Team",
-    "avgRecentPosition": 17.8,
+    "avgRecentPosition": 18.4,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 17.238095238095237,
+    "avgDryPosition": 17.434782608695652,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "STR": {
     "team": "Aston Martin",
-    "avgRecentPosition": 19.0,
+    "avgRecentPosition": 19.6,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 18.523809523809526,
+    "avgDryPosition": 18.565217391304348,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "ALO": {
     "team": "Aston Martin",
-    "avgRecentPosition": 16.4,
+    "avgRecentPosition": 17.8,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 16.38095238095238,
+    "avgDryPosition": 16.652173913043477,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "BOT": {
     "team": "Cadillac F1 Team",
-    "avgRecentPosition": 20.4,
+    "avgRecentPosition": 20.0,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 19.047619047619047,
+    "avgDryPosition": 19.0,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "HAD": {
     "team": "Red Bull",
-    "avgRecentPosition": 7.2,
-    "avgRecentPoints": 6.0,
-    "avgDryPosition": 7.944444444444445,
+    "avgRecentPosition": 8.6,
+    "avgRecentPoints": 5.0,
+    "avgDryPosition": 8.3,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 18
+    "racesCount": 20
   },
   "PIA": {
     "team": "McLaren",
-    "avgRecentPosition": 6.6,
-    "avgRecentPoints": 8.4,
-    "avgDryPosition": 8.380952380952381,
+    "avgRecentPosition": 5.4,
+    "avgRecentPoints": 11.2,
+    "avgDryPosition": 7.913043478260869,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "HUL": {
     "team": "Audi",
-    "avgRecentPosition": 11.0,
-    "avgRecentPoints": 1.0,
-    "avgDryPosition": 12.904761904761905,
+    "avgRecentPosition": 11.8,
+    "avgRecentPoints": 0.2,
+    "avgDryPosition": 12.782608695652174,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 21
+    "racesCount": 23
   },
   "TSU": {
     "team": "RB F1 Team",
@@ -217,11 +217,11 @@
   },
   "CAM": {
     "team": "Haas F1 Team",
-    "avgRecentPosition": 17.5,
+    "avgRecentPosition": 16.75,
     "avgRecentPoints": 0.0,
-    "avgDryPosition": 17.5,
+    "avgDryPosition": 16.75,
     "avgWetPosition": null,
     "wetRaceCount": 0,
-    "racesCount": 2
+    "racesCount": 4
   }
 }
