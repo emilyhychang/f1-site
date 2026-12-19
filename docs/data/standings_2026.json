@@ -2,42 +2,42 @@
   {
     "driver": "Andrea Kimi Antonelli",
     "team": "Mercedes",
-    "points": 359.0
+    "points": 374.0
   },
   {
     "driver": "Max Verstappen",
     "team": "Red Bull",
-    "points": 259.0
+    "points": 284.0
   },
   {
     "driver": "Lewis Hamilton",
     "team": "Ferrari",
-    "points": 234.0
+    "points": 242.0
   },
   {
     "driver": "George Russell",
     "team": "Mercedes",
-    "points": 228.0
-  },
-  {
-    "driver": "Charles Leclerc",
-    "team": "Ferrari",
-    "points": 215.0
+    "points": 240.0
   },
   {
     "driver": "Lando Norris",
     "team": "McLaren",
-    "points": 213.0
+    "points": 223.0
+  },
+  {
+    "driver": "Charles Leclerc",
+    "team": "Ferrari",
+    "points": 221.0
   },
   {
     "driver": "Oscar Piastri",
     "team": "McLaren",
-    "points": 131.0
+    "points": 149.0
   },
   {
     "driver": "Isack Hadjar",
     "team": "Red Bull",
-    "points": 122.0
+    "points": 126.0
   },
   {
     "driver": "Liam Lawson",
@@ -47,7 +47,7 @@
   {
     "driver": "Pierre Gasly",
     "team": "Alpine F1 Team",
-    "points": 40.0
+    "points": 42.0
   },
   {
     "driver": "Arvid Lindblad",
@@ -62,7 +62,7 @@
   {
     "driver": "Oliver Bearman",
     "team": "Haas F1 Team",
-    "points": 19.0
+    "points": 20.0
   },
   {
     "driver": "Gabriel Bortoleto",
